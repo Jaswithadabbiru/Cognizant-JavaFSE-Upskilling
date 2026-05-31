@@ -1,2 +1,2 @@
 # Cognizant-JavaFSE-Upskilling
-Solutions for Digital-Nurture-JavaFSE Upskilling Modules
+This repository contains my solutions for the Core Java Exercises as part of the upskilling program
